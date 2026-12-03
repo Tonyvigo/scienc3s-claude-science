@@ -12,7 +12,7 @@ Uso:
      [--equipo equipo.json] [--persona "Nombre;Afiliación;ORCID;rol"]... \
      [--area agricolas] [--tipo articulo] [--idioma es] [--licencia cc-by-4.0] \
      [--disciplina "Viticultura"] [--institucion "UNCuyo"] [--resumen-archivo resumen.txt] \
-     [--palabras "riego, vino"] [--anio 2026] [--doi 10.xxxx/yyy] [--procedencia registro.json] \
+     [--palabras "riego, vino"] [--anio 2026] [--doi 10.xxxx/yyy] [--procedencia registro.json] [--revision informe-revision.md] \
      [--salida paquete.json] [--sitio https://scienc3s-dapp-integracion.netlify.app]
 
 Solo biblioteca estándar de Python 3.8+.
@@ -133,6 +133,10 @@ def armar(a):
         paquete["ficha"] = ficha
     if a.procedencia:
         paquete["procedencia"] = huella_archivo(a.procedencia)
+    if a.revision:
+        # Revisión previa: la constancia guarda la huella del informe, como
+        # prueba de que la versión que se registra fue revisada antes.
+        paquete["revision"] = huella_archivo(a.revision)
     return paquete
 
 
@@ -154,6 +158,7 @@ def main(argv=None):
     ap.add_argument("--disciplina"); ap.add_argument("--institucion"); ap.add_argument("--resumen-archivo")
     ap.add_argument("--palabras"); ap.add_argument("--anio", type=int); ap.add_argument("--doi")
     ap.add_argument("--procedencia", help="registro de procedencia de Claude Science (se guarda sólo su huella)")
+    ap.add_argument("--revision", help="informe de la revisión previa (se guarda sólo su huella)")
     ap.add_argument("--salida", help="guardar también el paquete en JSON")
     ap.add_argument("--sitio", default=SITIO)
     a = ap.parse_args(argv)
@@ -168,7 +173,7 @@ def main(argv=None):
         with open(a.salida, "w", encoding="utf-8") as f:
             json.dump(p, f, ensure_ascii=False, indent=2)
     print(json.dumps({"enlace": url, "huella_archivo": p["archivo"]["huella"], "titulo": p["titulo"],
-                      "equipo": len(p.get("equipo", [])), "procedencia": p.get("procedencia")}, ensure_ascii=False, indent=2))
+                      "equipo": len(p.get("equipo", [])), "procedencia": p.get("procedencia"), "revision": p.get("revision")}, ensure_ascii=False, indent=2))
     return 0
 
 

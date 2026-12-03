@@ -2,10 +2,11 @@
 
 **Español** · [English](#english)
 
-Prepará desde Claude Science el registro de tu trabajo en **SCIENC3S**: una constancia de **fecha y autoría** para tu artículo, tesis, figura, conjunto de datos o e-book, con tu equipo y el rol de cada persona.
+Desde Claude Science, **revisá tu trabajo y después registralo** en **SCIENC3S**: una constancia de **fecha y autoría** para tu artículo, tesis, figura, conjunto de datos o e-book, con tu equipo y el rol de cada persona.
 
 | Para qué te sirve | Cómo |
 |---|---|
+| Registrar una versión revisada | Antes de registrar, Claude revisa estructura, declaraciones y guía de reporte (CONSORT, PRISMA, STROBE, TRIPOD+AI) y te muestra lo que falta. |
 | Probar que el trabajo es tuyo y desde cuándo | La constancia guarda la huella de tu archivo con fecha. |
 | Reconocer a tu equipo | Nombre, afiliación, ORCID y rol CRediT de cada persona. |
 | Vincular el trabajo con cómo se hizo | Si lo pedís, la constancia guarda la huella del registro de procedencia de Claude Science. |
@@ -18,9 +19,10 @@ Prepará desde Claude Science el registro de tu trabajo en **SCIENC3S**: una con
 
 ## Cómo funciona
 
-1. Le pedís a Claude que registre tu trabajo en SCIENC3S.
-2. La habilidad calcula en tu computadora la huella del archivo y arma título, equipo y ficha. **No sube nada.**
-3. Te da un enlace a «Registrar mi trabajo». Lo abrís, elegís el mismo archivo (aparece ✓ si coincide), generás tu frase y tocás un botón. La constancia se descarga sola.
+1. Le pedís a Claude que revise y registre tu trabajo en SCIENC3S.
+2. **Revisión previa:** Claude te muestra lo que falta y corregís lo que quieras. Así registrás la versión final, porque la constancia certifica esa versión exacta.
+3. La habilidad calcula en tu computadora la huella del archivo y arma título, equipo y ficha. **No sube nada.**
+4. Te da un enlace a «Registrar mi trabajo». Lo abrís, elegís el mismo archivo (aparece ✓ si coincide), generás tu frase y tocás un botón. La constancia se descarga sola.
 
 ## Qué podés comprobar vos mismo
 
@@ -44,7 +46,7 @@ La constancia es una prueba de fecha cierta que un juez valora (art. 317 del Có
 <a id="english"></a>
 # Register on SCIENC3S · Claude Science skill
 
-Prepare, from Claude Science, the registration of your work on **SCIENC3S**: a certificate of **date and authorship** for your article, thesis, figure, dataset or e-book, with your team and each person's role.
+From Claude Science, **review your work and then register it** on **SCIENC3S**: a certificate of **date and authorship** for your article, thesis, figure, dataset or e-book, with your team and each person's role.
 
 ## Install
 
@@ -53,9 +55,10 @@ Prepare, from Claude Science, the registration of your work on **SCIENC3S**: a c
 
 ## How it works
 
-1. Ask Claude to register your work on SCIENC3S.
-2. The skill computes the file's fingerprint on your computer and prepares the title, team and record. **Nothing is uploaded.**
-3. You get a link to «Register my work». Open it, choose the same file (✓ if it matches), generate your passphrase and press one button. The certificate downloads automatically.
+1. Ask Claude to review and register your work on SCIENC3S.
+2. **Prior review:** Claude shows what is missing and you fix what you want, so you register the final version.
+3. The skill computes the file's fingerprint on your computer and prepares the title, team and record. **Nothing is uploaded.**
+4. You get a link to «Register my work». Open it, choose the same file (✓ if it matches), generate your passphrase and press one button. The certificate downloads automatically.
 
 ## What you can check yourself
 
