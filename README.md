@@ -14,8 +14,13 @@ Desde Claude Science, **revisá tu trabajo y después registralo** en **SCIENC3S
 
 ## Instalar
 
-- **Desde GitHub:** en Claude Science, **Settings › Skills › Add skill › Import from GitHub** y pegá la dirección de este repositorio. Para actualizarla: **Settings › Skills › Imported › ⋯ › Check for updates…**.
-- **Desde la dApp:** descargá el .zip en https://scienc3s-dapp-integracion.netlify.app/claude-science.html y usá **Add skill › Upload a skill**.
+Elegí tu caso; no hace falta saber programar. La página https://scienc3s-dapp-integracion.netlify.app/claude-science.html lo explica paso a paso.
+
+| Usás | Camino rápido | Camino manual |
+|---|---|---|
+| **Claude Science** | **Settings › Skills › Add skill › Import from GitHub** y pegá la dirección de este repositorio. Se actualiza con **⋯ › Check for updates…** | Descargá el .zip de la página y usá **Add skill › Upload a skill** |
+| **Claude** en la web o en la app de escritorio | — | Activá **Code execution and file creation** en **Settings › Capabilities**; después **Customize › Skills › + › Create skill › Upload a skill** con el .zip |
+| Plan **Team o Enterprise** de tu institución | Quien administra Claude la sube una vez en **Organization settings › Plugins & skills** y queda para todo el equipo | — |
 
 ## Cómo funciona
 
@@ -50,8 +55,11 @@ From Claude Science, **review your work and then register it** on **SCIENC3S**: 
 
 ## Install
 
-- **From GitHub:** in Claude Science, **Settings › Skills › Add skill › Import from GitHub** and paste this repository's address.
-- **From the dApp:** download the .zip at https://scienc3s-dapp-integracion.netlify.app/claude-science.html and use **Add skill › Upload a skill**.
+- **Claude Science:** **Settings › Skills › Add skill › Import from GitHub** and paste this repository's address (update with **⋯ › Check for updates…**), or upload the .zip with **Add skill › Upload a skill**.
+- **Claude on the web or desktop app:** turn on **Code execution and file creation** in **Settings › Capabilities**, then **Customize › Skills › + › Create skill › Upload a skill** with the .zip.
+- **Team or Enterprise plan:** your admin uploads it once in **Organization settings › Plugins & skills** and everyone gets it.
+
+The .zip is at https://scienc3s-dapp-integracion.netlify.app/claude-science.html
 
 ## How it works
 
