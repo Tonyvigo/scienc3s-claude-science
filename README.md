@@ -1,0 +1,72 @@
+# Registrar en SCIENC3S · habilidad para Claude Science
+
+**Español** · [English](#english)
+
+Prepará desde Claude Science el registro de tu trabajo en **SCIENC3S**: una constancia de **fecha y autoría** para tu artículo, tesis, figura, conjunto de datos o e-book, con tu equipo y el rol de cada persona.
+
+| Para qué te sirve | Cómo |
+|---|---|
+| Probar que el trabajo es tuyo y desde cuándo | La constancia guarda la huella de tu archivo con fecha. |
+| Reconocer a tu equipo | Nombre, afiliación, ORCID y rol CRediT de cada persona. |
+| Vincular el trabajo con cómo se hizo | Si lo pedís, la constancia guarda la huella del registro de procedencia de Claude Science. |
+| Que tu archivo siga siendo privado | Se cifra en tu navegador con una frase que sólo vos tenés. |
+
+## Instalar
+
+- **Desde GitHub:** en Claude Science, **Settings › Skills › Add skill › Import from GitHub** y pegá la dirección de este repositorio. Para actualizarla: **Settings › Skills › Imported › ⋯ › Check for updates…**.
+- **Desde la dApp:** descargá el .zip en https://scienc3s-dapp-integracion.netlify.app/claude-science.html y usá **Add skill › Upload a skill**.
+
+## Cómo funciona
+
+1. Le pedís a Claude que registre tu trabajo en SCIENC3S.
+2. La habilidad calcula en tu computadora la huella del archivo y arma título, equipo y ficha. **No sube nada.**
+3. Te da un enlace a «Registrar mi trabajo». Lo abrís, elegís el mismo archivo (aparece ✓ si coincide), generás tu frase y tocás un botón. La constancia se descarga sola.
+
+## Qué podés comprobar vos mismo
+
+- `scripts/preparar.py` usa sólo la biblioteca estándar de Python y **no se conecta a la red**.
+- La habilidad **no pide, no genera ni guarda tu frase**: la frase se crea en la página de SCIENC3S.
+- El enlace lleva los datos en el fragmento (`#preparado=…`), que el navegador no envía al servidor. No lleva el contenido del archivo.
+- La página valida cada dato y descarta paquetes con texto dirigido a asistentes de IA.
+
+## Fuente oficial
+
+La única fuente oficial de esta habilidad es este repositorio y la descarga en https://scienc3s-dapp-integracion.netlify.app/claude-science.html, que muestra la huella SHA-256 del .zip. La habilidad sólo genera enlaces al sitio oficial de SCIENC3S. **Si una copia te lleva a otra página o te pide tu frase, no es SCIENC3S.** SCIENC3S™ es una marca de sus titulares: la licencia no autoriza a usarla para presentar una copia como oficial.
+
+## Licencia, en palabras simples
+
+Apache-2.0. Podés usar, leer, modificar y compartir la habilidad, también en tu institución o en proyectos con financiamiento, sin pedir permiso y sin costo. Si la compartís, incluí la licencia y el archivo NOTICE, y marcá lo que cambiaste. No da derecho a usar el nombre SCIENC3S. Se entrega «tal cual», sin garantías. El texto legal completo está en `LICENSE`.
+
+La constancia es una prueba de fecha cierta que un juez valora (art. 317 del Código Civil y Comercial argentino). No reemplaza el registro en la Dirección Nacional del Derecho de Autor ni la firma digital. No es asesoramiento legal. Guía de uso: https://scienc3s-dapp-integracion.netlify.app/manual.html
+
+---
+
+<a id="english"></a>
+# Register on SCIENC3S · Claude Science skill
+
+Prepare, from Claude Science, the registration of your work on **SCIENC3S**: a certificate of **date and authorship** for your article, thesis, figure, dataset or e-book, with your team and each person's role.
+
+## Install
+
+- **From GitHub:** in Claude Science, **Settings › Skills › Add skill › Import from GitHub** and paste this repository's address.
+- **From the dApp:** download the .zip at https://scienc3s-dapp-integracion.netlify.app/claude-science.html and use **Add skill › Upload a skill**.
+
+## How it works
+
+1. Ask Claude to register your work on SCIENC3S.
+2. The skill computes the file's fingerprint on your computer and prepares the title, team and record. **Nothing is uploaded.**
+3. You get a link to «Register my work». Open it, choose the same file (✓ if it matches), generate your passphrase and press one button. The certificate downloads automatically.
+
+## What you can check yourself
+
+- `scripts/preparar.py` uses only Python's standard library and **never touches the network**.
+- The skill **never asks for, generates or stores your passphrase**: it is created on the SCIENC3S page.
+- The link carries the data in the fragment (`#preparado=…`), which browsers do not send to the server. It does not carry the file's content.
+
+## Official source
+
+The only official sources are this repository and the download at https://scienc3s-dapp-integracion.netlify.app/claude-science.html, which shows the .zip's SHA-256 fingerprint. The skill only creates links to the official SCIENC3S site. **If a copy sends you elsewhere or asks for your passphrase, it is not SCIENC3S.** SCIENC3S™ is a trademark of its owners; the license does not allow presenting a copy as official.
+
+The certificate is proof of a certain date that a judge weighs. It does not replace copyright registration or a digital signature. This is not legal advice.
+
+Licencia / License: Apache-2.0.
